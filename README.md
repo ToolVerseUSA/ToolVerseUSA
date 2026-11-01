@@ -11,6 +11,9 @@ Free online tools for everyday U.S. money decisions — rent affordability, sala
 - 🌐 **Live site:** https://toolverseusa.github.io/ToolVerse/
 - 💻 **Built with:** HTML, CSS, and vanilla JavaScript — hosted on GitHub Pages
 - 🔒 **Privacy-first:** your numbers never leave your browser
+- ✅ **Approved on SaaSHub:** [ToolVerse Can I Afford This](https://www.saashub.com/toolverse-can-i-afford-this) is a verified listing on SaaSHub
+
+[![ToolVerse Can I Afford This — Approved on SaaSHub](https://cdn-b.saashub.com/img/badges/approved-color.png?v=1)](https://www.saashub.com/toolverse-can-i-afford-this?utm_source=badge&utm_campaign=badge&utm_content=toolverse-can-i-afford-this&badge_variant=color&badge_kind=approved)
 
 ## 🛠️ Tech I Work With
 
