@@ -14,6 +14,10 @@ Free online tools for everyday U.S. money decisions — rent affordability, sala
 - ✅ **Approved on SaaSHub:** [ToolVerse Can I Afford This](https://www.saashub.com/toolverse-can-i-afford-this) is a verified listing on SaaSHub
 
 [![ToolVerse Can I Afford This — Approved on SaaSHub](https://cdn-b.saashub.com/img/badges/approved-color.png?v=1)](https://www.saashub.com/toolverse-can-i-afford-this?utm_source=badge&utm_campaign=badge&utm_content=toolverse-can-i-afford-this&badge_variant=color&badge_kind=approved)
+- ✅ **Verified on directree:** [ToolVerse USA](https://www.directree.io/tool/toolverse-usa) is a verified listing on directree
+
+[![Verified on directree](https://www.directree.io/badge/directree-badge-lightmode.svg#gh-light-mode-only)](https://www.directree.io/tool/toolverse-usa)
+[![Verified on directree](https://www.directree.io/badge/directree-badge-darkmode.svg#gh-dark-mode-only)](https://www.directree.io/tool/toolverse-usa)
 
 ## 🛠️ Tech I Work With
 
