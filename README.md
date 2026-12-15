@@ -18,6 +18,10 @@ Free online tools for everyday U.S. money decisions — rent affordability, sala
 
 <a href="https://www.directree.io/tool/toolverse-usa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.directree.io/badge/directree-badge-darkmode.svg"><img src="https://www.directree.io/badge/directree-badge-lightmode.svg" alt="Verified on directree"></picture></a>
 
+- ✅ **On AI Lounge:** [Imran Khan](https://ai.lounge.ai/@toolverseusa) is a member of the AI Lounge founder community
+
+[![Imran is on AI Lounge](https://img.shields.io/badge/AI_Lounge-Imran_is_on_AI_Lounge-f97316?style=for-the-badge)](https://ai.lounge.ai/@toolverseusa)
+
 ## 🛠️ Tech I Work With
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
